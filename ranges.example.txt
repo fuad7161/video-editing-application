@@ -1,0 +1,5 @@
+# One clip per line using either comma or space separation
+# start,end
+00:00:02,00:00:08
+00:00:10 00:00:16
+25.5,32
